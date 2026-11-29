@@ -12,11 +12,11 @@
     const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent)
       || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
-    // Keep learning parameters in the fragment; never send conversation URLs to the site.
+    // Preserve content query and private conversation fragment on fallback.
     document.addEventListener('DOMContentLoaded', () => {
       const link = document.getElementById('open-installed');
-      link.href = 'cntnct-physics://learning/open' + location.hash;
-      if (!location.hash && !isIOS) window.location.replace(googlePlayUrl);
+      link.href = 'cntnct-physics://learning/open' + location.search + location.hash;
+      if (!location.search && !location.hash && !isIOS) window.location.replace(googlePlayUrl);
     });
   </script>
 </head>
