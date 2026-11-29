@@ -12,14 +12,19 @@
     const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent)
       || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
-    window.location.replace(isIOS ? appStoreUrl : googlePlayUrl);
+    // Keep learning parameters in the fragment; never send conversation URLs to the site.
+    document.addEventListener('DOMContentLoaded', () => {
+      const link = document.getElementById('open-installed');
+      link.href = 'cntnct-physics://learning/open' + location.hash;
+      if (!location.hash && !isIOS) window.location.replace(googlePlayUrl);
+    });
   </script>
 </head>
 <body>
   <main>
     <h1>さわっておぼえる物理</h1>
-    <p>お使いの端末に対応するストアへ移動しています。</p>
-    <p>移動しない場合は、対応するストアを選んでください。</p>
+    <p><a id="open-installed" href="cntnct-physics://learning/open">インストール済みのアプリで開く</a></p>
+    <p>アプリが未インストールの場合は、対応するストアを選んでください。</p>
     <p><a href="https://play.google.com/store/apps/details?id=com.daryama275.physics">Google Play で入手</a></p>
     <p><a href="https://apps.apple.com/jp/app/id6803118421">App Store で入手</a></p>
   </main>
