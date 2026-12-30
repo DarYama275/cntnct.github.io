@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect Your AI — Physics by Containnect</title>
+  <meta name="description" content="How to connect the physics app to Claude, ChatGPT and other AIs, and use interactive diagrams and problems in your conversation. Examples, daily uses, disconnecting and troubleshooting.">
+  <link rel="canonical" href="https://containnect.com/en/physics-ai-connect.html">
+  <link rel="alternate" hreflang="ja" href="https://containnect.com/physics-ai-connect.html">
+  <link rel="alternate" hreflang="en" href="https://containnect.com/en/physics-ai-connect.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://containnect.com/en/physics-ai-connect.html">
+  <meta property="og:title" content="Connect Your AI — Physics by Containnect">
+  <meta property="og:description" content="How to connect the physics app to Claude, ChatGPT and other AIs, and use interactive diagrams and problems in your conversation. Examples, daily uses, disconnecting and troubleshooting.">
+  <meta property="og:image" content="https://containnect.com/assets/feature_graphic.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Noto+Sans:wght@300;400;700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .guide{max-width:760px;margin:0 auto;padding:8rem 1.5rem 5rem}
+    .guide h1{font-family:var(--title);font-size:clamp(1.5rem,5vw,2.1rem);line-height:1.5;margin-bottom:1.2rem}
+    .guide h2{font-size:1.25rem;font-weight:700;margin:3.2rem 0 1rem;padding-top:1.6rem;border-top:1px solid var(--border)}
+    .guide h3{font-size:1rem;font-weight:700;margin:1.8rem 0 .5rem}
+    .guide p,.guide li{color:#b9b9cc;line-height:1.9}
+    .guide p{margin-bottom:.9rem}
+    .guide ol,.guide ul{padding-left:1.4rem;margin-bottom:1rem}
+    .guide li{margin-bottom:.45rem}
+    .guide a:not(.btn){color:var(--accent)}
+    .guide strong{color:var(--text);font-weight:700}
+    .guide code{font-family:var(--mono);color:var(--text);background:var(--surface);border:1px solid var(--border);padding:.15rem .45rem;overflow-wrap:anywhere}
+    .guide blockquote{margin:0 0 .7rem;padding:.8rem 1rem;background:var(--surface);border-left:3px solid var(--accent);color:var(--text);line-height:1.7}
+    .guide .scroll{overflow-x:auto;margin-bottom:1rem}
+    .guide table{width:100%;border-collapse:collapse}
+    .guide th,.guide td{text-align:left;vertical-align:top;padding:.7rem .8rem;border-bottom:1px solid var(--border);line-height:1.7}
+    .guide th{color:var(--text);font-weight:700}.guide td{color:#b9b9cc}
+    .guide .actions{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem}
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="./" class="nav-logo">cntnct</a>
+    <ul class="nav-links">
+      <li><a href="./physics.html">Physics App</a></li>
+    </ul>
+  </nav>
+  <main class="guide">
+    <p class="section-label">// connect your ai</p>
+    <p><a href="../physics-ai-connect.html" lang="ja" hreflang="ja">日本語</a></p>
+    <h1>Learn physics with interactive diagrams in your own AI</h1>
+    <p>Connect the physics app “さわっておぼえる物理” to Claude, ChatGPT or another AI, and use its textbook, interactive diagrams and problems inside your conversation. There is no account to create, and 10 uses a day are free.</p>
+    <p>The course covers Japanese high school physics. Most material is in Japanese; some is also available in English, and your AI can explain the rest in your language.</p>
+
+    <h2 id="examples">What you can ask</h2>
+    <h3>Understand with an interactive diagram</h3>
+    <blockquote>Show me the spring–mass diagram. What happens to the period if the mass increases?</blockquote>
+    <p>The diagram appears in the conversation, with sliders to try. This needs an AI app that can display interactive content.</p>
+    <h3>Solve problems and get them graded</h3>
+    <blockquote>Give me the intuitive quiz on conservation of momentum, one question at a time, and explain each answer.</blockquote>
+    <blockquote>Give me a calculation problem on uniformly accelerated motion.</blockquote>
+    <p>The numbers in calculation problems are picked at random each time.</p>
+    <h3>Get an explanation based on the textbook</h3>
+    <blockquote>Explain the Doppler effect using the physics textbook.</blockquote>
+    <h3>Explore an everyday question</h3>
+    <blockquote>Which inquiry topics about everyday physics can we work through together?</blockquote>
+
+    <h2 id="requirements">What you need</h2>
+    <ul>
+      <li>The latest version of the app on an iPhone or Android phone. You approve the connection there.</li>
+      <li>An account with Claude, ChatGPT, Muse or Grok.</li>
+    </ul>
+    <p>Depending on your AI plan, adding outside services may be unavailable or limited in number.</p>
+
+    <h2 id="connect">How to connect</h2>
+    <h3>Claude</h3>
+    <ol>
+      <li>In the physics app, open 設定 (Settings) → AIと連携 (Connect an AI) and choose Claude.</li>
+      <li>Tap Claudeに追加する (Add to Claude). Claude opens its add screen; check the details and add the connector.</li>
+      <li>Select Connect. A two-digit number appears. Remember it and tap the button that opens the physics app.</li>
+      <li>Enter the number in the app and approve the connection.</li>
+    </ol>
+    <h3>ChatGPT, Muse and Grok</h3>
+    <ol>
+      <li>In the physics app, open 設定 → AIと連携 and choose your AI.</li>
+      <li>Add the server URL shown there to the connector settings of your AI. Muse also asks for the Client ID shown in the app.</li>
+      <li>Start the connection in your AI, enter the two-digit number in the physics app, and approve.</li>
+    </ol>
+    <p>Server URL: <code>https://mcp.containnect.com/mcp</code></p>
+    <p><strong>Do not approve a connection that you did not start yourself.</strong></p>
+
+    <h2 id="limits">Daily uses</h2>
+    <div class="scroll"><table>
+      <tr><th>Free</th><td>10 uses a day</td></tr>
+      <tr><th>With one ticket</th><td>Up to 100 uses in total, for that day only</td></tr>
+      <tr><th>Reset</th><td>00:00 Japan time (UTC+9)</td></tr>
+    </table></div>
+    <p>Each time the AI uses a lesson, diagram or problem counts as one use, so a single question can take several. The app shows what is left under AIと連携, and you can also ask your AI how many uses remain.</p>
+    <p>Tickets are used only inside the app. Nothing is bought or spent from the conversation.</p>
+
+    <h2 id="privacy">Your data</h2>
+    <ul>
+      <li>The AI receives lessons, diagrams, problems and grading results.</li>
+      <li>We never receive the full conversation. Answers to problems are not stored after grading.</li>
+      <li>No name or email address is needed. Please keep personal information out of the conversation.</li>
+    </ul>
+    <p>See the <a href="../privacy_physics.html">Privacy Policy (Japanese)</a> for details. AI explanations can contain mistakes, so check important points against a textbook.</p>
+
+    <h2 id="disconnect">Disconnecting</h2>
+    <p>In the physics app, open 設定 → AIと連携 and tap 解除する (Disconnect) next to the AI. Then remove the connector in your AI’s settings.</p>
+
+    <h2 id="help">Troubleshooting</h2>
+    <h3>AIと連携 is missing from the app</h3>
+    <p>Update the app to the latest version.</p>
+    <h3>The AI does not use the physics material</h3>
+    <p>Check that the connector is turned on in your AI’s settings. Start a new conversation and mention the physics app by name.</p>
+    <h3>A diagram does not appear</h3>
+    <p>Update your AI app or try it in a browser. Some AI apps cannot display interactive diagrams; the same diagrams are in the physics app.</p>
+    <h3>It stopped working</h3>
+    <p>Check the remaining uses under AIと連携. If some are left, tap 利用権を確認 (Check access) and reconnect the connector in your AI.</p>
+
+    <h2 id="support">Contact</h2>
+    <p>Send questions, problems and security concerns through the form. The name of your AI and any message you saw help us find the cause.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://forms.gle/xLJMrN7GDd4kz5ki6" target="_blank" rel="noopener">Contact form</a>
+      <a class="btn btn-ghost" href="./physics.html#download">Get the app</a>
+    </div>
+  </main>
+  <footer>
+    <a href="./" class="footer-logo">cntnct</a>
+    <ul class="footer-links">
+      <li><a href="../privacy_physics.html">Privacy Policy (Japanese)</a></li>
+      <li><a href="../terms_physics.html">Terms of Use (Japanese)</a></li>
+    </ul>
+    <p class="footer-copy">© 2026 Containnect. All rights reserved.</p>
+  </footer>
+</body>
+</html>
