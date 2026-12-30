@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIと連携する方法 — さわっておぼえる物理</title>
+  <meta name="description" content="「さわっておぼえる物理」をClaudeやChatGPTなどのAIとつなぎ、会話の中で動く図解や問題を使う方法。使い方の例、回数、解除方法、困ったときの対処。">
+  <link rel="canonical" href="https://containnect.com/physics-ai-connect.html">
+  <link rel="alternate" hreflang="ja" href="https://containnect.com/physics-ai-connect.html">
+  <link rel="alternate" hreflang="en" href="https://containnect.com/en/physics-ai-connect.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://containnect.com/physics-ai-connect.html">
+  <meta property="og:title" content="AIと連携する方法 — さわっておぼえる物理">
+  <meta property="og:description" content="「さわっておぼえる物理」をClaudeやChatGPTなどのAIとつなぎ、会話の中で動く図解や問題を使う方法。使い方の例、回数、解除方法、困ったときの対処。">
+  <meta property="og:image" content="https://containnect.com/assets/feature_graphic.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Noto+Sans+JP:wght@300;400;700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <style>
+    .guide{max-width:760px;margin:0 auto;padding:8rem 1.5rem 5rem}
+    .guide h1{font-family:var(--title);font-size:clamp(1.5rem,5vw,2.1rem);line-height:1.5;margin-bottom:1.2rem}
+    .guide h2{font-size:1.25rem;font-weight:700;margin:3.2rem 0 1rem;padding-top:1.6rem;border-top:1px solid var(--border)}
+    .guide h3{font-size:1rem;font-weight:700;margin:1.8rem 0 .5rem}
+    .guide p,.guide li{color:#b9b9cc;line-height:1.9}
+    .guide p{margin-bottom:.9rem}
+    .guide ol,.guide ul{padding-left:1.4rem;margin-bottom:1rem}
+    .guide li{margin-bottom:.45rem}
+    .guide a:not(.btn){color:var(--accent)}
+    .guide strong{color:var(--text);font-weight:700}
+    .guide code{font-family:var(--mono);color:var(--text);background:var(--surface);border:1px solid var(--border);padding:.15rem .45rem;overflow-wrap:anywhere}
+    .guide blockquote{margin:0 0 .7rem;padding:.8rem 1rem;background:var(--surface);border-left:3px solid var(--accent);color:var(--text);line-height:1.7}
+    .guide .scroll{overflow-x:auto;margin-bottom:1rem}
+    .guide table{width:100%;border-collapse:collapse}
+    .guide th,.guide td{text-align:left;vertical-align:top;padding:.7rem .8rem;border-bottom:1px solid var(--border);line-height:1.7}
+    .guide th{color:var(--text);font-weight:700}.guide td{color:#b9b9cc}
+    .guide .actions{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem}
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="./index.html" class="nav-logo">cntnct</a>
+    <ul class="nav-links">
+      <li><a href="./physics.html">さわっておぼえる物理</a></li>
+    </ul>
+  </nav>
+  <main class="guide">
+    <p class="section-label">// connect your ai</p>
+    <p><a href="./en/physics-ai-connect.html" lang="en" hreflang="en">English</a></p>
+    <h1>いつものAIと、動く図解で物理を学ぶ</h1>
+    <p>「さわっておぼえる物理」をClaudeやChatGPTなどのAIとつなぐと、AIとの会話の中で、アプリの教科書・動く図解・問題を使えます。会員登録は不要で、毎日10回まで無料です。</p>
+
+    <h2 id="examples">できること</h2>
+    <p>つないだあとは、普段の言葉で頼めます。</p>
+    <h3>動く図解を見ながら理解する</h3>
+    <blockquote>ばね振り子の図解を見せて。重さを変えると周期はどうなる？</blockquote>
+    <p>会話の中に図解が表示され、値を動かして確かめられます。図解の表示に対応したAIで使えます。</p>
+    <h3>問題を解いて、その場で採点してもらう</h3>
+    <blockquote>運動量保存の直感クイズを1問ずつ出して。答えたら解説して。</blockquote>
+    <blockquote>等加速度運動の計算問題を出して。</blockquote>
+    <p>計算問題は、数値が毎回ランダムに選ばれます。</p>
+    <h3>教科書をもとに説明してもらう</h3>
+    <blockquote>ドップラー効果を、教科書の内容をもとに中学生にもわかるように説明して。</blockquote>
+    <h3>身近な疑問から探究する</h3>
+    <blockquote>身近な疑問から始める探究学習を一緒にやりたい。どんなテーマがある？</blockquote>
+
+    <h2 id="requirements">必要なもの</h2>
+    <ul>
+      <li>「さわっておぼえる物理」の最新版（iPhoneまたはAndroid）。連携を許可するときに使います</li>
+      <li>Claude、ChatGPT、Muse、Grokのいずれかのアカウント</li>
+    </ul>
+    <p>AIのプランによっては、外部サービスを追加できない場合や、追加できる数に上限がある場合があります。</p>
+
+    <h2 id="connect">つなぎ方</h2>
+    <h3>Claude</h3>
+    <ol>
+      <li>物理アプリの「設定」→「AIと連携」を開き、「Claude」を選びます。</li>
+      <li>「Claudeに追加する」を押すと、Claudeの追加画面が開きます。内容を確認して追加します。</li>
+      <li>「接続」を押すと、2桁の番号が表示されます。番号を覚えて「物理アプリを開く」を押します。</li>
+      <li>アプリで番号を入力し、連携を許可します。</li>
+    </ol>
+    <h3>ChatGPT・Muse・Grok</h3>
+    <ol>
+      <li>物理アプリの「設定」→「AIと連携」で、使うAIを選びます。</li>
+      <li>表示されたサーバーURLを、AI側のコネクタの設定に追加します。Museでは、アプリに表示されるClient IDも入力します。</li>
+      <li>AI側で接続を始め、2桁の番号を物理アプリに入力して許可します。</li>
+    </ol>
+    <p>サーバーURL：<code>https://mcp.containnect.com/mcp</code></p>
+    <p><strong>自分で接続を始めていないときは、許可しないでください。</strong></p>
+
+    <h2 id="limits">使える回数</h2>
+    <div class="scroll"><table>
+      <tr><th>無料</th><td>1日10回</td></tr>
+      <tr><th>チケット1枚</th><td>その日だけ、合計100回まで</td></tr>
+      <tr><th>回数が戻る時刻</th><td>毎日0時（日本時間）</td></tr>
+    </table></div>
+    <p>AIが教材・図解・問題を1回使うごとに、1回と数えます。1つの質問で数回使うこともあります。残り回数はアプリの「AIと連携」で確認できます。AIに「あと何回使える？」と聞くこともできます。</p>
+    <p>チケットはアプリの「AIと連携」から使います。会話の中で購入や消費が行われることはありません。</p>
+
+    <h2 id="privacy">データの取り扱い</h2>
+    <ul>
+      <li>AIには、教材・図解・問題と採点結果が渡ります。</li>
+      <li>当方が会話の全文を受け取ることはありません。問題への解答は、採点が終わると保存しません。</li>
+      <li>氏名やメールアドレスは必要ありません。AIとの会話にも、個人情報は書かないようにしてください。</li>
+    </ul>
+    <p>くわしくは<a href="./privacy_physics.html">プライバシーポリシー</a>をご覧ください。AIの説明には誤りが含まれることがあります。大切な内容は、教科書などでも確かめてください。</p>
+
+    <h2 id="disconnect">連携をやめるには</h2>
+    <p>物理アプリの「設定」→「AIと連携」を開き、「連携中のAI」から「解除する」を選びます。AI側の設定に残ったコネクタは、AI側で削除してください。</p>
+
+    <h2 id="help">困ったときは</h2>
+    <h3>「AIと連携」が見つからない</h3>
+    <p>アプリを最新版に更新してください。</p>
+    <h3>AIが物理アプリの教材を使ってくれない</h3>
+    <p>AIの設定で、このコネクタが有効になっているか確認してください。新しい会話を始め、「さわっておぼえる物理の教材を使って」と頼むと使われやすくなります。</p>
+    <h3>図解が表示されない</h3>
+    <p>AIのアプリを最新版にするか、ブラウザ版で試してください。AIによっては、図解の表示に対応していません。その場合は、アプリで同じ図解を見られます。</p>
+    <h3>途中から使えなくなった</h3>
+    <p>まず、アプリの「AIと連携」で残り回数を確認してください。回数が残っている場合は、「利用権を確認」を押し、AI側でコネクタをつなぎ直してください。</p>
+
+    <h2 id="support">お問い合わせ</h2>
+    <p>使い方の質問、不具合の報告、安全に関するご連絡は、フォームからお送りください。使っているAIの名前と、表示されたメッセージを書いていただくと調べやすくなります。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://forms.gle/xLJMrN7GDd4kz5ki6" target="_blank" rel="noopener">お問い合わせフォーム</a>
+      <a class="btn btn-ghost" href="./physics.html#download">アプリを入手</a>
+    </div>
+  </main>
+  <footer>
+    <a href="./index.html" class="footer-logo">cntnct</a>
+    <ul class="footer-links">
+      <li><a href="./privacy_physics.html">プライバシーポリシー</a></li>
+      <li><a href="./terms_physics.html">利用規約</a></li>
+      <li><a href="./tokusho.html">特定商取引法に基づく表記</a></li>
+    </ul>
+    <p class="footer-copy">© 2026 Containnect. All rights reserved.</p>
+  </footer>
+</body>
+</html>
