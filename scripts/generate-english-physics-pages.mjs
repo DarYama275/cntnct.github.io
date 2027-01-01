@@ -25,7 +25,7 @@ function makePage(section) {
   const url = BASE + '/en/physics-topics/' + filename;
   const japaneseUrl = BASE + '/physics-topics/' + filename;
   const title = en.title + ' (' + section.id + ') | Interactive Physics Learning';
-  const description = compact(en.summary + ' Explore high school physics concepts with interactive diagrams and practice in the Sawatte Oboeru Physics app.', 160);
+  const description = compact(en.summary + ' Explore high school physics concepts with interactive diagrams and practice in the Haptuition Physics app.', 160);
   const keywords = [...new Set((section.keywords || []).map((item) => item.en?.trim()).filter(Boolean))];
   const keywordList = keywords.length
     ? '<ul>' + keywords.map((keyword) => '<li>' + escapeHtml(keyword) + '</li>').join('') + '</ul>'
