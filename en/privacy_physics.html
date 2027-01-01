@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VisTouch Physics Privacy Policy — Containnect</title>
+<link rel="canonical" href="https://containnect.com/en/privacy_physics.html">
+<link rel="alternate" hreflang="en" href="https://containnect.com/en/privacy_physics.html">
+<link rel="alternate" hreflang="ja" href="https://containnect.com/privacy_physics.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Noto+Sans:wght@300;400;700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #0a0a0f;
+      --surface:   #111118;
+      --border:    #1e1e2e;
+      --accent:    #4af0c4;
+      --accent2:   #7b6fff;
+      --text:      #e8e8f0;
+      --muted:     #6b6b88;
+      --mono:      'DM Mono', monospace;
+      --sans:      'Noto Sans', sans-serif;
+      --title:     'Space Mono', monospace;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      font-weight: 300;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(74,240,196,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(74,240,196,0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.2rem 2.5rem;
+      background: rgba(10,10,15,0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-logo {
+      font-family: var(--title);
+      font-size: 1.05rem;
+      letter-spacing: 0.15em;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--accent); }
+
+    main {
+      position: relative;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 8rem 2.5rem 6rem;
+    }
+
+    .page-eyebrow {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.3em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 1.2rem;
+      opacity: 0;
+      animation: fadeUp 0.8s 0.2s forwards;
+    }
+
+    .page-title {
+      font-family: var(--title);
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-bottom: 0.8rem;
+      opacity: 0;
+      animation: fadeUp 0.8s 0.35s forwards;
+    }
+
+    .page-meta {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      margin-bottom: 3.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+      opacity: 0;
+      animation: fadeUp 0.8s 0.5s forwards;
+      line-height: 1.8;
+    }
+
+    .content {
+      opacity: 0;
+      animation: fadeUp 0.8s 0.65s forwards;
+    }
+
+    .app-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      color: var(--accent2);
+      background: rgba(123,111,255,0.08);
+      border: 1px solid rgba(123,111,255,0.2);
+      border-radius: 4px;
+      padding: 0.35rem 0.9rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .policy-section { margin-bottom: 2.8rem; }
+
+    .policy-section h2 {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .policy-section h2::before {
+      content: '';
+      display: inline-block;
+      width: 20px;
+      height: 1.5px;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .policy-section p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 2;
+      margin-bottom: 0.8rem;
+    }
+    .policy-section p:last-child { margin-bottom: 0; }
+
+    .policy-section ul {
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 2;
+      padding-left: 1.4em;
+      margin: 0.6rem 0 0.8rem;
+    }
+
+    .policy-section ul li { margin-bottom: 0.4rem; }
+
+    .policy-section ul small {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+      opacity: 0.7;
+      display: block;
+      line-height: 1.6;
+    }
+
+    .policy-section a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(74,240,196,0.3);
+      transition: border-color 0.2s;
+    }
+    .policy-section a:hover { border-color: var(--accent); }
+
+    .revision-history {
+      margin-top: 3rem;
+      padding: 1.4rem 1.6rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+
+    .revision-history h3 {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    .revision-history ul { list-style: none; padding: 0; }
+
+    .revision-history ul li {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+      line-height: 1.9;
+      display: flex;
+      gap: 1rem;
+    }
+
+    .revision-history .rev-ver { color: var(--accent2); flex-shrink: 0; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 2.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-logo {
+      font-family: var(--title);
+      font-size: 0.9rem;
+      color: var(--muted);
+      letter-spacing: 0.15em;
+    }
+
+    .footer-links { display: flex; gap: 1.5rem; list-style: none; }
+
+    .footer-links a {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .footer-links a:hover { color: var(--accent); }
+
+    .footer-copy {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      color: var(--muted);
+      opacity: 0.5;
+      width: 100%;
+      text-align: right;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 768px) {
+      nav { padding: 1rem 1.2rem; }
+      .nav-links { gap: 1.2rem; }
+      main { padding: 7rem 1.2rem 4rem; }
+      footer { padding: 2rem 1.2rem; flex-direction: column; align-items: flex-start; }
+      .footer-copy { text-align: left; }
+    }
+
+    @media (max-width: 480px) {
+      .nav-links { display: none; }
+    }
+  </style>
+</head><body>
+<nav><a href="./" class="nav-logo">cntnct</a><ul class="nav-links"><li><a href="./">Home</a></li><li><a href="./physics-ai-connect.html">Connect an AI</a></li><li><a href="./#contact">Contact</a></li></ul></nav>
+<main><p class="page-eyebrow">// legal</p><h1 class="page-title">Privacy Policy</h1><p class="page-meta">App: さわっておぼえる物理 (VisTouch Physics)<br>Provider: Containnect<br>Translation of the Japanese policy v1.4 (December 30, 2026)</p><div class="content"><p style="margin-bottom:1.5rem">This is an English translation for reference. If the two differ, the <a href="../privacy_physics.html" style="color:var(--accent)">Japanese version</a> applies.</p><div class="app-label">VisTouch Physics</div><section class="policy-section"><h2>1. Information we handle</h2><p>The App does not collect your name, email address or similar details as account information. Your ordinary learning progress and history are stored on your device. When you choose to use the AI features, the “Learn from a share” feature or a connection with an external AI service (section 3), the input needed for that feature is sent to our server (Cloudflare).</p><p>To provide the App, our server may transmit, process or store the following:</p><ul><li>An anonymous identifier created in the App (installation ID). It does not identify a person and is reset when you reinstall the App or change devices.</li><li>IDs of purchased content</li><li>Purchase transaction information issued by Google Play or the App Store</li><li>Your remaining tickets for AI chat and their usage history</li><li>The date and version of your agreement to the Terms of Service</li><li>Times of access to content (to detect misuse)</li><li>Public URLs and shared text you send with “Learn from a share”. They are sent only when you tap the button to learn from that content.</li><li>Public metadata obtained from the shared page or post, such as title, description, author display name and thumbnail URL</li></ul><p>We do not send your ordinary learning progress and history outside your device, except as described in section 3. “Learn from a share” does not permanently store the shared URL itself; a hash of the normalized URL is used as a cache key. Public metadata and the classification result may be cached for up to 30 days to avoid analysing the same public content again. Shared text is not stored in this cache. In-app purchases involve communication with the payment services of Google Play and the App Store.</p></section>
+<section class="policy-section"><h2>2. Data in the AI features</h2><p>The AI question feature and “Learn from a share” in the App use the Anthropic API. When you use them, the information needed for AI processing, such as your question, shared text and public metadata of the shared page, is sent to Anthropic through our server.</p><p>Input to the AI features is processed by safety systems that detect inappropriate or harmful use. If such use is detected, we may restrict the AI features for the device identifier concerned.</p><p>Please do not include personal information such as your name or contact details. For how Anthropic handles data, see the <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">Anthropic privacy policy</a>.</p><p>To check the content of a shared public URL, our server may access YouTube, TikTok, Instagram, X, other source services or websites to obtain public metadata. At present the App does not store third-party video files or send them to an AI.</p><p>Do not share private pages, pages that require sign-in, or URLs or text containing personal information. Use the feature only for information you have the necessary rights or permission to share.</p></section>
+<section class="policy-section" id="ai-connection"><h2>3. Connections with external AI services</h2><p>You can connect the App with an external AI service such as Claude or ChatGPT (a “Connected AI”) and use the App’s learning materials, diagrams and problems in its conversations. The connection is optional and is made only when you approve it in the App. If you do not connect, the information in this section is not sent.</p><p>When you use a connection, our server (Cloudflare) processes or stores the following:</p><ul><li>Information used to verify the device: an identifier of a public key created by the App on your device, the operating system type and an anonymous user ID issued by our server. Apple or Google mechanisms are used to confirm that the App is genuine. On Android, verification data is sent to Google for checking.</li><li>The type of Connected AI, the status and times of approval and disconnection, and the authentication information needed to maintain the connection (such as values used to check credentials we issued)</li><li>The number of uses per day</li><li>If you use a ticket to raise the daily number of uses: the installation ID, the date and the ticket usage record. The installation ID is sent to check and use your tickets. The connection server stores only a value converted for matching.</li><li>Security records, such as whether a connection or use was allowed and when. They do not include conversations, questions or answers.</li><li>Search terms, the chosen material or problem, and answers to problems sent by the Connected AI. They are processed to respond and to grade, and are not stored afterwards. We do not receive the full conversation.</li><li>A matching value derived from the source IP address. It is used only to prevent excessive access and is deleted within a few hours. The IP address itself is not stored.</li></ul><p>The following features send information only when you choose to use them. They may not be available at all times.</p><ul><li>Adding results from a Connected AI to your learning record: the problem ID, whether the answer was correct, the time and the type of Connected AI are contained in a link shown in the conversation. When you open the link in the App, our server checks that the content has not been altered. The server does not store it. It is saved on your device only if you choose to record it.</li><li>Sharing a study plan with a Connected AI: your schedule and learning status for each material, such as correct answers, number of sessions and last study date, are sent and provided to the Connected AI you approved. The copy of your learning status expires after 24 hours and a change proposed by the AI after 72 hours; both are then deleted.</li></ul><p>We use this information to provide the connection, manage the number of uses, prevent misuse and handle faults. We do not use it for advertising. Answers are not stored after grading.</p><p>Information stored on the server is deleted automatically when it is no longer needed. Typical retention periods are:</p><ul><li>Number of uses per day and records of raising it with a ticket: until the end of that day (Japan time)</li><li>Anonymous user ID, device public key identifier, connection status and credential check values: while connected. They are deleted within about two days after you remove all connections. They are also deleted if you remove the App without disconnecting, or do not use the connection for about one month.</li><li>Security records: 90 days</li></ul><p>Information needed to prevent misuse, such as the identifier of a device that has been blocked for misuse, may be kept longer. Separately from the connection server, remaining tickets and their usage history are stored as described in section 1.</p><p>Materials, grading results and other responses are provided to the Connected AI you chose. Conversations in that service and its handling of the information provided are subject to its own terms and privacy policy. Please do not enter personal information such as your name or contact details.</p><p>You can disconnect at any time from “AIと連携” (Connect an AI) in the App. The Connected AI can then no longer use the App’s materials or records.</p></section>
+<section class="policy-section"><h2>4. Moving to another device</h2><p>Purchased tickets can be carried over by restoring purchases with the same store account (Google Account or Apple ID). However, the remaining number of tickets is managed on our server under a device identifier, so we cannot guarantee that it carries over when you change devices or reinstall the App. The same applies to tickets granted free of charge.</p></section>
+<section class="policy-section"><h2>5. Contact</h2><p>Please use our <a href="https://forms.gle/xLJMrN7GDd4kz5ki6" target="_blank" rel="noopener">contact form</a>, which is provided through Google Forms. Your inquiry and any email address you choose to enter are used only to respond and as a reference for improving the App. Entering an email address is optional. We do not guarantee a reply, but may respond where necessary.</p></section>
+<section class="policy-section"><h2>6. Scope</h2><p>This policy applies only to the App.</p></section>
+<section class="policy-section"><h2>7. Changes</h2><p>This policy may be changed without prior notice.</p></section>
+</div></main>
+<footer><span class="footer-logo">Containnect</span><ul class="footer-links"><li><a href="./physics-ai-connect.html">Connect an AI</a></li><li><a href="../privacy_physics.html">日本語</a></li><li><a href="./#contact">Contact</a></li></ul><p class="footer-copy">© 2026 Containnect. All rights reserved.</p></footer>
+</body></html>
